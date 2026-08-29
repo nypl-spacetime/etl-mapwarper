@@ -5,7 +5,7 @@
   "main": "mapwarper.js",
   "devDependencies": {
     "spacetime-generate-etl-readme": "^0.1.5",
-    "standard": "^8.4.0"
+    "standard": "^17.1.2"
   },
   "repository": {
     "type": "git",
